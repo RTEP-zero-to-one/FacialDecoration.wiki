@@ -1,5 +1,5 @@
 # Requirements
-111
+
 # User stories
 
 <font size=4>User stories are used in the software development process as a form of expression to describe requirements; in order to quickly target potential people who would use <strong><i>FacialDecoration</i></strong>.</font>
