@@ -1,4 +1,4 @@
-<div align=center> <img src='https://github.com/RTEP-zero-to-one/FacialDecoration/blob/dev/assets/logo.jpg' alt="logo" width="450" />
+<div align=center> <img src='https://github.com/RTEP-zero-to-one/FacialDecoration/blob/dev/assets/logo.jpg' alt="logo" width="300" />
 
 # Welcome to the FacialDecoration wiki!</div>
 
