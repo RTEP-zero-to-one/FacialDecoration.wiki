@@ -1,4 +1,3 @@
-# Program 
-# Structure 
+# Program Structure 
 # GUI Design 
 # UnitTest
