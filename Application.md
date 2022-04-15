@@ -19,7 +19,7 @@ This installation is currently only available for **Linux** machines. We have te
 ```
 git clone https://github.com/RTEP-zero-to-one/FacialDecoration.git
 ```
-2. Install Dependency with Script
+2. Install Dependency with Script (Installation of Qt and OpenCV may consume a lot of time)
 ```
 
 ```
