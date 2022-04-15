@@ -31,3 +31,14 @@ cd FacialDecoration && sh build.sh
 ```
 ./FacialDecoration
 ```
+
+## Run Test
+1. Finish step 1~3 in Build Application
+2. Change **UnitTest** file path to $ProjectRootDir, because the resource files are not compiled with CMake and they are not in build directory.
+```
+cp build/UnitTest .
+```
+3. Run UnitTest
+```
+./UnitTest
+```
