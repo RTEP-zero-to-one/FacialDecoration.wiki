@@ -21,11 +21,11 @@ git clone https://github.com/RTEP-zero-to-one/FacialDecoration.git
 ```
 2. Install Dependency with Script (Installation of Qt and OpenCV may consume a lot of time)
 ```
-
+cd FacialDecoration && sh install_dependency.sh
 ```
 3. Build the Application
 ```
-cd FacialDecoration && sh build.sh
+sh build.sh
 ```
 4. Run the Application
 ```
