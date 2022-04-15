@@ -1,4 +1,4 @@
 # Program Structure 
 # GUI Design 
 # UnitTest
-We use [GoogleTest](https://github.com/google/googletest) as the test framework and deploy [Github Action](https://github.com/RTEP-zero-to-one/FacialDecoration/blob/main/.github/workflows/compileTest.yml) to check cmake configuration. Considering the setup of Qt and OpenCV is very time consuming and Github Action can't persistent compilation environment, which contributes to each action is very time consuming. Thus, we use Docker Container(xeonhis/rtep_dev:qt) as Github Action running environment, containing setup of Qt5, OpenCV4 and GoogleTest framework.
+We use [GoogleTest-1.11.0](https://github.com/google/googletest) as the test framework and deploy [Github Action](https://github.com/RTEP-zero-to-one/FacialDecoration/blob/main/.github/workflows/compileTest.yml) to check cmake configuration. Considering the setup of Qt and OpenCV is very time consuming and Github Action can't persistent compilation environment, which contributes to each action is very time consuming. Thus, we use Docker Container(xeonhis/rtep_dev:qt) as Github Action running environment, containing setup of Qt5, OpenCV4 and GoogleTest framework.
