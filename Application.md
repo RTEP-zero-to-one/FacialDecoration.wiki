@@ -6,7 +6,7 @@ The facial decoration is a real-time face detection and instant beautification a
 ## Stand-alone Application
 If you want to quickly download and run our project, simply use the script we provide:.
 ```
-
+wget https://raw.githubusercontent.com/RTEP-zero-to-one/FacialDecoration/main/FacialDecoration.tar.gz && tar -xzvf FacialDecoration.tar.gz && 
 ```
 
 This installation is currently only available for **Linux** machines. We have tested our software on
