@@ -3,7 +3,7 @@ The implementation of the project is divided into roughly three parts, namely im
 The brief introduction of each module is as follows.
 # Algorithm Design
 The use flow of the image processing algorithm is shown in the following figure：
-![](https://github.com/RTEP-zero-to-one/FacialDecoration/blob/main/assets/sequence.png)
+<div align=center><img src= https://github.com/RTEP-zero-to-one/FacialDecoration/blob/main/assets/sequence.png /></div>
 
 From the specific implementation of the algorithm, the project contains the following .cpp files and .h files.
 | function name | Content |
