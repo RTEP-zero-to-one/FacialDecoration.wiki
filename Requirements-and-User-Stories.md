@@ -4,7 +4,7 @@
 
 <font size=4>User stories are used in the software development process as a form of expression to describe requirements; in order to quickly target potential people who would use <strong><i>FacialDecoration</i></strong>.</font>
 
-Of the many beauty cameras commonly available on the market, the majority are female users. For FacialDecoration's potential users, on the other hand, we have targeted those who prefer anime, which avoids the influence of gender preference. For these users, the most frequent users of this product are likely to be those who are live streamers and who will attract followers in this way. This is followed by those who are often active on social networks and like to share their lives.
+Of the many beauty cameras commonly available on the market, the majority are female users. For FacialDecoration's potential users, on the other hand, we have targeted those who prefer anime, which avoids the influence of gender preference. Of all the users,, the most frequent users of this product are likely to be those who are live streamers and who will attract followers in this way. The next most frequent are those who are regularly active on social networks, who like to share their lives and who love anime.
 
 Thus, some basic user characteristics can be summarised:
 
