@@ -3,7 +3,7 @@ The implementation of the project is divided into roughly three parts, namely im
 The brief introduction of each module is as follows.
 # Algorithm Design
 The use flow of the image processing algorithm is shown in the following figure：
-![](blob:https://www.processon.com/95742d7b-cb5d-4474-a305-204929ed2ff7)
+![img](blob:https://www.processon.com/95742d7b-cb5d-4474-a305-204929ed2ff7)
 From the specific implementation of the algorithm, the project contains the following .cpp files and .h files.
 | function name | Content |
 |-----|-----|
