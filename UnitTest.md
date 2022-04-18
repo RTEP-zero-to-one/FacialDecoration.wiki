@@ -4,7 +4,7 @@ We use GoogleTest-1.11.0 as the test framework and deploy Github Action to check
 
 Here is the test result of the filters.
 
-### Original Picture
+### ORIGINAL PICTURE
 ![test](https://user-images.githubusercontent.com/97854168/163824724-0d322436-3929-48bf-85bb-c90fd4c7c82a.jpg)
 
 ### OLDFATION
