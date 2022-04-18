@@ -1,1 +1,1 @@
-##Sequence Diagram
+Sequence Diagram
