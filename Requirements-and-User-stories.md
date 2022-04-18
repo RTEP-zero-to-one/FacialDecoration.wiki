@@ -1,5 +1,5 @@
 # Requirements
-We aim to enable all users to discover a new version of themselves. Our products include a wide range of stickers for anime characters and fantastic filters, and users can also upload their favorite stickers according to their preferences.
+We aim to enable all users to discover a new version of themselves. Our products include a wide range of stickers for anime characters and fantastic filters, and users can also upload their favorite stickers according to their needs.
 
 # User stories
 
