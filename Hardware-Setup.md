@@ -7,7 +7,8 @@ Raspberry Pi Legacy Camera v1.3
 
 # Required Module Setup
 1. Connect Camera to Raspberry Pi by FPC cable.
-2. Enable Raspberry Pi Legacy Camera Support.
+2. Modify Raspberry Pi Configuration by
 ```
 sudo raspi-config
 ```
+3. Enable Raspberry Pi Legacy Camera Support.
