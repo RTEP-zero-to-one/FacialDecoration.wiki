@@ -1,8 +1,8 @@
-#System design
+# System design
 
 
 
-#Sequence diagram
+# Sequence diagram
 
 The facial decoration has four functions, namely Sticker, Filter, Whitening and Dermabrasion. All functions can be used individually or stacked, in no particular order.
 
