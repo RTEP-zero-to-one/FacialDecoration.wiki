@@ -29,7 +29,3 @@ From the specific implementation of the algorithm, the project contains the foll
 | `Mat transform(const Mat& res)` | Transform the original sticker picture to a new size and angle according to the angle calculated by eyes location |
 | `Mat decorate(const Mat& src, const Mat& res)` | Do boundary check and do stick function |
 | `bool getAngle(const Mat& src)` | Obtain the position of the human eye in the picture through human eye detection and pixel statistics |
-
-# GUI Design 
-# UnitTest
-We use [GoogleTest-1.11.0](https://github.com/google/googletest) as the test framework and deploy [Github Action](https://github.com/RTEP-zero-to-one/FacialDecoration/blob/main/.github/workflows/compileTest.yml) to check cmake configuration. Considering the setup of Qt and OpenCV is very time consuming and Github Action can't persistent compilation environment, which contributes to each action is very time consuming. Thus, we use Docker Container(xeonhis/rtep_dev:qt) as Github Action running environment, containing setup of Qt5, OpenCV4 and GoogleTest framework.
