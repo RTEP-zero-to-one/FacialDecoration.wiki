@@ -45,3 +45,4 @@ cp build/UnitTest .
 
 ## Display
 
+<img src=https://github.com/RTEP-zero-to-one/FacialDecoration/blob/main/assets/display.png width="800"/>
